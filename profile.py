@@ -12,5 +12,5 @@ class UserProfile:
 
 
 if __name__ == "__main__":
-    user = UserProfile("Lohesvar R S", "lohesvar@example.com")
+    user = UserProfile("Lohesvar", "lohesvar@example.com")
     user.display_profile()
